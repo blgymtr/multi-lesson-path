@@ -49,6 +49,24 @@ Propriétés principales :
 - **Silencieux quand rien n'est pertinent.** Si rien ne correspond, le hook n'affiche rien et se termine avec le code 0. Un échec de hook ne bloque jamais l'action en cours de Claude.
 - **Local.** Les hooks n'envoient rien nulle part. Toutes les données vivent dans un seul dossier, `MLP_HOME`.
 
+## À quoi ça sert
+
+- Développeurs qui utilisent Claude Code sur plusieurs projets et retombent sans cesse sur les mêmes pièges d'environnement ou d'outils.
+- Équipes qui veulent un ensemble partagé et relisable de courtes leçons plutôt qu'un fichier de notes toujours plus gros.
+- Personnes qui veulent garder la trace de corrections issues de vraies sessions : `mlp harvest` et `mlp distill` transforment d'anciennes transcriptions en brouillons à relire.
+- Garder un contexte d'agent réduit : quelques courtes leçons ne sont injectées que lorsqu'un prompt, un fichier modifié ou une sortie de commande correspond.
+- Toute personne qui veut une mémoire sans serveur, sans base de données et sans appel de modèle dans la chaîne de récupération.
+
+## Pistes d'amélioration
+
+- Ajouter une correspondance sémantique, par exemple des synonymes ou des embeddings, comme couche optionnelle à côté de la correspondance actuelle par mots-clés, motifs de chemin et sous-chaînes d'erreur.
+- Ajouter un workflow de CI : le dépôt a une suite de tests (`npm test` via `scripts/run-tests.js`) mais aucun workflow ne la lance à chaque push.
+- Prendre en charge d'autres agents de code dotés de hooks ; aujourd'hui le projet dépend des cinq événements de hook de Claude Code et de leurs formats JSON.
+- Rendre l'analyse des transcriptions pour harvest plus tolérante aux changements de format, avec des jeux de test versionnés pour chaque format connu.
+- Refaire le benchmark de tokens avec plus de tâches, plus de répétitions et d'autres modèles ; l'actuel est petit et n'utilise qu'un modèle.
+- Proposer une petite interface de relecture des brouillons et des retours, en plus des commandes `review`, `accept` et `reject` en ligne de commande.
+- Traduire les documents de `docs/` ; seule la page de résultats existe pour l'instant dans une deuxième langue.
+
 ## Démarrage rapide
 
 Prérequis : Node.js 18 ou plus récent. Il n'y a aucune dépendance npm.

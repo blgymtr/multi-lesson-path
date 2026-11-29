@@ -49,6 +49,24 @@ Wichtige Eigenschaften:
 - **Still, wenn nichts relevant ist.** Wenn nichts passt, gibt der Hook nichts aus und beendet sich mit 0. Hook-Fehler blockieren nie die Aktion, die Claude gerade ausführt.
 - **Lokal.** Hooks senden nirgendwohin etwas. Alle Daten liegen in einem einzigen Ordner, `MLP_HOME`.
 
+## Wofür es gut ist
+
+- Entwickler, die Claude Code in mehreren Projekten nutzen und immer wieder auf dieselben Umgebungs- oder Werkzeugfallen stoßen.
+- Teams, die statt einer ständig wachsenden Notizdatei einen gemeinsamen, prüfbaren Satz kurzer Lektionen wollen.
+- Menschen, die Lösungen aus echten Sessions festhalten wollen: `mlp harvest` und `mlp distill` machen aus alten Transkripten Entwürfe zur Prüfung.
+- Den Kontext des Agenten klein halten: Wenige kurze Lektionen werden nur eingespielt, wenn ein Prompt, eine bearbeitete Datei oder eine Befehlsausgabe passt.
+- Alle, die ein Gedächtnis ohne Server, ohne Datenbank und ohne Modellaufruf beim Abruf wollen.
+
+## Ideen für die Zukunft
+
+- Semantisches Matching ergänzen, etwa Synonyme oder Embeddings, als optionale Schicht neben dem heutigen Matching über Schlüsselwörter, Pfad-Globs und Fehler-Teilstrings.
+- Einen CI-Workflow ergänzen: Das Repository hat eine Testsuite (`npm test` über `scripts/run-tests.js`), aber keinen Workflow, der sie bei jedem Push startet.
+- Andere Coding-Agenten mit Hook-Systemen unterstützen; heute hängt das Projekt an den fünf Hook-Ereignissen von Claude Code und ihren JSON-Formaten.
+- Das Transkript-Parsing für Harvest toleranter gegenüber Formatänderungen machen, mit versionierten Testdaten für jedes bekannte Format.
+- Den Token-Benchmark mit mehr Aufgaben, mehr Wiederholungen und anderen Modellen wiederholen; der aktuelle ist klein und nutzt nur ein Modell.
+- Neben den Kommandozeilenbefehlen `review`, `accept` und `reject` eine kleine Oberfläche zum Prüfen von Entwürfen und Feedback anbieten.
+- Die Dokumente unter `docs/` übersetzen; bisher gibt es nur die Ergebnisseite in einer zweiten Sprache.
+
 ## Schnellstart
 
 Voraussetzungen: Node.js 18 oder neuer. Es gibt keine npm-Abhängigkeiten.

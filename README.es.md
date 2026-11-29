@@ -49,6 +49,24 @@ Propiedades clave:
 - **Silencioso cuando no es relevante.** Si nada coincide, el hook no imprime nada y termina con código 0. Los fallos de un hook nunca bloquean la acción que Claude está realizando.
 - **Local.** Los hooks no envían nada a ninguna parte. Todos los datos viven en una sola carpeta, `MLP_HOME`.
 
+## Para qué sirve
+
+- Desarrolladores que usan Claude Code en varios proyectos y tropiezan una y otra vez con las mismas trampas de entorno o de herramientas.
+- Equipos que quieren un conjunto compartido y revisable de lecciones cortas en lugar de un archivo de notas cada vez más grande.
+- Personas que quieren conservar correcciones de sesiones reales: `mlp harvest` y `mlp distill` convierten transcripciones pasadas en borradores para revisar.
+- Mantener pequeño el contexto del agente: unas pocas lecciones cortas se inyectan solo cuando coincide un prompt, un archivo editado o la salida de un comando.
+- Cualquiera que quiera una memoria sin servidor, sin base de datos y sin llamada a un modelo en la recuperación.
+
+## Ideas para el futuro
+
+- Añadir coincidencia semántica, por ejemplo sinónimos o embeddings, como capa opcional junto a la coincidencia actual por palabras clave, patrones de ruta y subcadenas de error.
+- Añadir un workflow de CI: el repositorio tiene un conjunto de pruebas (`npm test` mediante `scripts/run-tests.js`) pero ningún workflow que lo ejecute en cada push.
+- Admitir otros agentes de código con sistemas de hooks; hoy depende de los cinco eventos de hook de Claude Code y de sus formatos JSON.
+- Hacer que el análisis de transcripciones de harvest tolere mejor los cambios de formato, con datos de prueba versionados para cada formato conocido.
+- Repetir el benchmark de tokens con más tareas, más repeticiones y otros modelos; el actual es pequeño y usa un solo modelo.
+- Ofrecer una pequeña interfaz para revisar borradores y comentarios, además de los comandos `review`, `accept` y `reject` de la línea de comandos.
+- Traducir los documentos de `docs/`; hasta ahora solo la página de resultados existe en un segundo idioma.
+
 ## Inicio rápido
 
 Requisitos: Node.js 18 o superior. No hay dependencias de npm.

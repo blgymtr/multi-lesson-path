@@ -49,6 +49,24 @@ Temel özellikler:
 - **İlgisiz olduğunda sessiz.** Hiçbir şey eşleşmezse kanca hiçbir şey yazdırmaz ve 0 koduyla çıkar. Kanca hataları, Claude'un yaptığı işi asla engellemez.
 - **Yerel.** Kancalar hiçbir yere veri göndermez. Tüm veriler `MLP_HOME` adlı tek bir klasörde durur.
 
+## Ne işe yarar
+
+- Claude Code'u birden fazla projede kullanan ve hep aynı ortam ya da araç tuzaklarına takılan geliştiriciler.
+- Sürekli büyüyen tek bir not dosyası yerine, paylaşılan ve gözden geçirilebilen kısa dersler isteyen ekipler.
+- Gerçek oturumlardan çıkan çözümleri kaydetmek isteyenler: `mlp harvest` ve `mlp distill` eski transkriptleri gözden geçirilecek taslaklara çevirir.
+- Ajan bağlamını küçük tutmak: birkaç kısa ders, yalnız bir istem, düzenlenen bir dosya ya da bir komut çıktısı eşleştiğinde eklenir.
+- Sunucusuz, veritabanısız ve geri getirme yolunda model çağrısı olmayan bir hafıza isteyen herkes.
+
+## Gelecek için fikirler
+
+- Şu anki anahtar kelime, yol glob'u ve hata alt dizgisi eşleştirmesinin yanına isteğe bağlı bir katman olarak anlamsal eşleştirme eklemek, örneğin eş anlamlılar ya da embedding'ler.
+- Bir CI iş akışı eklemek: depoda bir test paketi var (`scripts/run-tests.js` üzerinden `npm test`) ama her push'ta onu çalıştıran bir iş akışı yok.
+- Hook sistemi olan başka kodlama ajanlarını desteklemek; bugün proje Claude Code'un beş hook olayına ve JSON biçimlerine bağlı.
+- Harvest için transkript ayrıştırmasını biçim değişikliklerine daha toleranslı yapmak; bilinen her biçim için sürümlü test verisiyle.
+- Token kıyaslamasını daha fazla görev, daha fazla tekrar ve başka modellerle yinelemek; mevcut kıyaslama küçük ve tek model kullanıyor.
+- Komut satırındaki `review`, `accept` ve `reject` komutlarının yanında taslaklar ve geri bildirimler için küçük bir gözden geçirme arayüzü sunmak.
+- `docs/` altındaki belgeleri çevirmek; şimdilik yalnız sonuç sayfası ikinci bir dilde var.
+
 ## Hızlı başlangıç
 
 Gereksinimler: Node.js 18 veya daha yeni. npm bağımlılığı yoktur.

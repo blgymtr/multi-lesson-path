@@ -49,6 +49,24 @@ Key properties:
 - **Silent when irrelevant.** If nothing matches, the hook prints nothing and exits 0. Hook failures never block the action Claude is taking.
 - **Local.** Hooks send nothing anywhere. All data lives under one folder, `MLP_HOME`.
 
+## What it is good for
+
+- Developers who use Claude Code across several projects and keep hitting the same environment or tooling pitfalls.
+- Teams that want a shared, reviewable set of short lessons instead of one ever-growing notes file.
+- People who want fixes recorded from real sessions: `mlp harvest` and `mlp distill` turn past transcripts into drafts for review.
+- Keeping agent context small: a few short lessons are injected only when a prompt, an edited file or a command output matches.
+- Anyone who wants memory that works without a server, a database or a model call on the retrieval path.
+
+## Ideas for future work
+
+- Add semantic matching, for example synonyms or embeddings, as an optional layer next to the current keyword, glob and error-substring matching.
+- Add a CI workflow: the repository has a test suite (`npm test` via `scripts/run-tests.js`) but no workflow that runs it on every push.
+- Support other coding agents with hook systems; today it depends on Claude Code's five hook events and JSON shapes.
+- Make transcript parsing for harvest more tolerant of format changes, with versioned fixtures for each known format.
+- Repeat the token benchmark with more tasks, more repetitions and other models; the current one is small and uses a single model.
+- Offer a small review interface for drafts and feedback, besides the command-line `review`, `accept` and `reject` commands.
+- Translate the documents under `docs/`; only the results page exists in a second language so far.
+
 ## Quick start
 
 Requirements: Node.js 18 or newer. There are no npm dependencies.
