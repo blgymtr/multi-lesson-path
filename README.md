@@ -1,3 +1,7 @@
+<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="multi-lesson-path"></p>
+
+**English** · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md)
+
 <p align="center"><img src="docs/assets/banner.svg" alt="multi-lesson-path: Lessons that find you." width="100%"></p>
 
 <p align="center">
@@ -6,8 +10,6 @@
   <img src="https://img.shields.io/badge/dependencies-zero-success" alt="Zero dependencies">
   <img src="https://img.shields.io/badge/Claude%20Code-hooks-8A2BE2" alt="Claude Code hooks">
 </p>
-
-<p align="center"><b>Language:</b> English · <a href="README.tr.md">Türkçe</a></p>
 
 # multi-lesson-path
 
@@ -246,7 +248,7 @@ Full method, per-task tables and limitations: [benchmarks/token-cost/RESULTS.md]
 - **Hook timing.** Hooks are designed to finish in under 150 ms with about 300 lessons. Very large lesson sets or a slow disk can exceed that.
 - **Depends on Claude Code's hook interface.** The five hook events and their JSON shapes come from Claude Code. If that interface changes, `mlp doctor` and the hook error log are the first places to look.
 - **Transcript format.** Harvest reads Claude Code's session transcript format. Unrecognized lines are skipped, but the episode detection is only as good as the format it sees.
-- **Small benchmark only.** The token benchmark below is synthetic and small. Use `mlp stats` and `mlp review` to see how lessons behave on your own data.
+- **Small benchmark only.** The token benchmark above is synthetic and small. Use `mlp stats` and `mlp review` to see how lessons behave on your own data.
 
 ## Uninstall
 

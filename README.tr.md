@@ -1,3 +1,7 @@
+<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="multi-lesson-path"></p>
+
+[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · **Türkçe**
+
 <p align="center"><img src="docs/assets/banner.svg" alt="multi-lesson-path: İhtiyacın olduğunda sana gelen dersler." width="100%"></p>
 
 <p align="center">
@@ -6,8 +10,6 @@
   <img src="https://img.shields.io/badge/dependencies-zero-success" alt="Sıfır bağımlılık">
   <img src="https://img.shields.io/badge/Claude%20Code-hooks-8A2BE2" alt="Claude Code kancaları (hooks)">
 </p>
-
-**Dil:** [English](README.md) · Türkçe
 
 # multi-lesson-path
 
@@ -246,7 +248,7 @@ Tam yöntem, görev bazlı tablolar ve sınırlamalar: [benchmarks/token-cost/RE
 - **Kanca zamanlaması.** Kancalar, yaklaşık 300 derste 150 ms'nin altında bitecek şekilde tasarlanmıştır. Çok büyük ders kümeleri ya da yavaş bir disk bu süreyi aşabilir.
 - **Claude Code'un kanca arayüzüne bağlıdır.** Beş kanca olayı ve bunların JSON biçimleri Claude Code'dan gelir. Bu arayüz değişirse, ilk bakılacak yerler `mlp doctor` ve kanca hata günlüğüdür.
 - **Transkript biçimi.** Hasat, Claude Code'un oturum transkript biçimini okur. Tanınmayan satırlar atlanır, ancak bölüm tespiti yalnızca gördüğü biçim kadar iyidir.
-- **Yalnızca küçük bir kıyaslama.** Aşağıdaki token kıyaslaması sentetik ve küçüktür. Derslerin kendi verilerinde nasıl davrandığını görmek için `mlp stats` ve `mlp review` komutlarını kullan.
+- **Yalnızca küçük bir kıyaslama.** Yukarıdaki token kıyaslaması sentetik ve küçüktür. Derslerin kendi verilerinde nasıl davrandığını görmek için `mlp stats` ve `mlp review` komutlarını kullan.
 
 ## Kaldırma
 
