@@ -10,6 +10,10 @@ All notable changes to this project are documented here. The format follows
 
 - CI workflow that runs the test suite on Linux, Windows and macOS with Node.js 18, 22 and 24.
 
+### Fixed
+
+- On Linux and macOS, a Windows-style file path no longer takes its engine from the current directory.
+
 ## [0.1.0] - 2026-11-04
 
 Initial release.
