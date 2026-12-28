@@ -5,6 +5,7 @@
 <p align="center"><img src="docs/assets/banner.svg" alt="multi-lesson-path: lecciones que te encuentran." width="100%"></p>
 
 <p align="center">
+  <a href="https://github.com/blgymtr/multi-lesson-path/actions/workflows/ci.yml"><img src="https://github.com/blgymtr/multi-lesson-path/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="Licencia: MIT">
   <img src="https://img.shields.io/badge/node-%3E%3D18-brightgreen" alt="Node.js 18 o superior">
   <img src="https://img.shields.io/badge/dependencies-zero-success" alt="Cero dependencias">
@@ -60,7 +61,6 @@ Propiedades clave:
 ## Ideas para el futuro
 
 - Añadir coincidencia semántica, por ejemplo sinónimos o embeddings, como capa opcional junto a la coincidencia actual por palabras clave, patrones de ruta y subcadenas de error.
-- Añadir un workflow de CI: el repositorio tiene un conjunto de pruebas (`npm test` mediante `scripts/run-tests.js`) pero ningún workflow que lo ejecute en cada push.
 - Admitir otros agentes de código con sistemas de hooks; hoy depende de los cinco eventos de hook de Claude Code y de sus formatos JSON.
 - Hacer que el análisis de transcripciones de harvest tolere mejor los cambios de formato, con datos de prueba versionados para cada formato conocido.
 - Repetir el benchmark de tokens con más tareas, más repeticiones y otros modelos; el actual es pequeño y usa un solo modelo.

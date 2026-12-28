@@ -5,6 +5,7 @@
 <p align="center"><img src="docs/assets/banner.svg" alt="multi-lesson-path: Lektionen, die dich finden." width="100%"></p>
 
 <p align="center">
+  <a href="https://github.com/blgymtr/multi-lesson-path/actions/workflows/ci.yml"><img src="https://github.com/blgymtr/multi-lesson-path/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="Lizenz: MIT">
   <img src="https://img.shields.io/badge/node-%3E%3D18-brightgreen" alt="Node.js 18 oder neuer">
   <img src="https://img.shields.io/badge/dependencies-zero-success" alt="Keine Abhängigkeiten">
@@ -60,7 +61,6 @@ Wichtige Eigenschaften:
 ## Ideen für die Zukunft
 
 - Semantisches Matching ergänzen, etwa Synonyme oder Embeddings, als optionale Schicht neben dem heutigen Matching über Schlüsselwörter, Pfad-Globs und Fehler-Teilstrings.
-- Einen CI-Workflow ergänzen: Das Repository hat eine Testsuite (`npm test` über `scripts/run-tests.js`), aber keinen Workflow, der sie bei jedem Push startet.
 - Andere Coding-Agenten mit Hook-Systemen unterstützen; heute hängt das Projekt an den fünf Hook-Ereignissen von Claude Code und ihren JSON-Formaten.
 - Das Transkript-Parsing für Harvest toleranter gegenüber Formatänderungen machen, mit versionierten Testdaten für jedes bekannte Format.
 - Den Token-Benchmark mit mehr Aufgaben, mehr Wiederholungen und anderen Modellen wiederholen; der aktuelle ist klein und nutzt nur ein Modell.

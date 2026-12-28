@@ -5,6 +5,7 @@
 <p align="center"><img src="docs/assets/banner.svg" alt="multi-lesson-path: Lessons that find you." width="100%"></p>
 
 <p align="center">
+  <a href="https://github.com/blgymtr/multi-lesson-path/actions/workflows/ci.yml"><img src="https://github.com/blgymtr/multi-lesson-path/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT">
   <img src="https://img.shields.io/badge/node-%3E%3D18-brightgreen" alt="Node.js 18 or newer">
   <img src="https://img.shields.io/badge/dependencies-zero-success" alt="Zero dependencies">
@@ -60,7 +61,6 @@ Key properties:
 ## Ideas for future work
 
 - Add semantic matching, for example synonyms or embeddings, as an optional layer next to the current keyword, glob and error-substring matching.
-- Add a CI workflow: the repository has a test suite (`npm test` via `scripts/run-tests.js`) but no workflow that runs it on every push.
 - Support other coding agents with hook systems; today it depends on Claude Code's five hook events and JSON shapes.
 - Make transcript parsing for harvest more tolerant of format changes, with versioned fixtures for each known format.
 - Repeat the token benchmark with more tasks, more repetitions and other models; the current one is small and uses a single model.

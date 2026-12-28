@@ -5,6 +5,7 @@
 <p align="center"><img src="docs/assets/banner.svg" alt="multi-lesson-path: İhtiyacın olduğunda sana gelen dersler." width="100%"></p>
 
 <p align="center">
+  <a href="https://github.com/blgymtr/multi-lesson-path/actions/workflows/ci.yml"><img src="https://github.com/blgymtr/multi-lesson-path/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="Lisans: MIT">
   <img src="https://img.shields.io/badge/node-%3E%3D18-brightgreen" alt="Node.js 18 veya daha yeni">
   <img src="https://img.shields.io/badge/dependencies-zero-success" alt="Sıfır bağımlılık">
@@ -60,7 +61,6 @@ Temel özellikler:
 ## Gelecek için fikirler
 
 - Şu anki anahtar kelime, yol glob'u ve hata alt dizgisi eşleştirmesinin yanına isteğe bağlı bir katman olarak anlamsal eşleştirme eklemek, örneğin eş anlamlılar ya da embedding'ler.
-- Bir CI iş akışı eklemek: depoda bir test paketi var (`scripts/run-tests.js` üzerinden `npm test`) ama her push'ta onu çalıştıran bir iş akışı yok.
 - Hook sistemi olan başka kodlama ajanlarını desteklemek; bugün proje Claude Code'un beş hook olayına ve JSON biçimlerine bağlı.
 - Harvest için transkript ayrıştırmasını biçim değişikliklerine daha toleranslı yapmak; bilinen her biçim için sürümlü test verisiyle.
 - Token kıyaslamasını daha fazla görev, daha fazla tekrar ve başka modellerle yinelemek; mevcut kıyaslama küçük ve tek model kullanıyor.

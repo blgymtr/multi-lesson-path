@@ -5,6 +5,7 @@
 <p align="center"><img src="docs/assets/banner.svg" alt="multi-lesson-path : des leçons qui viennent à vous." width="100%"></p>
 
 <p align="center">
+  <a href="https://github.com/blgymtr/multi-lesson-path/actions/workflows/ci.yml"><img src="https://github.com/blgymtr/multi-lesson-path/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="Licence : MIT">
   <img src="https://img.shields.io/badge/node-%3E%3D18-brightgreen" alt="Node.js 18 ou plus récent">
   <img src="https://img.shields.io/badge/dependencies-zero-success" alt="Zéro dépendance">
@@ -60,7 +61,6 @@ Propriétés principales :
 ## Pistes d'amélioration
 
 - Ajouter une correspondance sémantique, par exemple des synonymes ou des embeddings, comme couche optionnelle à côté de la correspondance actuelle par mots-clés, motifs de chemin et sous-chaînes d'erreur.
-- Ajouter un workflow de CI : le dépôt a une suite de tests (`npm test` via `scripts/run-tests.js`) mais aucun workflow ne la lance à chaque push.
 - Prendre en charge d'autres agents de code dotés de hooks ; aujourd'hui le projet dépend des cinq événements de hook de Claude Code et de leurs formats JSON.
 - Rendre l'analyse des transcriptions pour harvest plus tolérante aux changements de format, avec des jeux de test versionnés pour chaque format connu.
 - Refaire le benchmark de tokens avec plus de tâches, plus de répétitions et d'autres modèles ; l'actuel est petit et n'utilise qu'un modèle.
