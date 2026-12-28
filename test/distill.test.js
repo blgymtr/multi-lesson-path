@@ -28,7 +28,7 @@ async function setup(mode) {
   await harvest({ home, roots: [path.join(base, 'projects')] });
   process.env.FAKE_CLAUDE_MODE = mode || 'ok';
   process.env.FAKE_CLAUDE_LOG = path.join(base, 'calls.log');
-  return { base, home, id: listCandidates(home)[0].id, log: process.env.FAKE_CLAUDE_LOG, cleanup: () => { delete process.env.FAKE_CLAUDE_MODE; delete process.env.FAKE_CLAUDE_LOG; fs.rmSync(base, { recursive: true, force: true }); } };
+  return { base, home, id: listCandidates(home)[0].id, log: process.env.FAKE_CLAUDE_LOG, cleanup: () => { delete process.env.FAKE_CLAUDE_MODE; delete process.env.FAKE_CLAUDE_LOG; fs.rmSync(base, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 }); } };
 }
 const ctxFor = (home) => { const o = []; const e = []; return { home, json: false, out: (l) => o.push(l), err: (l) => e.push(l), o, e }; };
 

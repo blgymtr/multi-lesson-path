@@ -46,7 +46,7 @@ test('long tool output and inputs are truncated to 2000 chars', async () => {
   const t = await readTranscript(f);
   assert.ok(t.events[0].input.command.length <= 2001);
   assert.ok(t.events[1].text.length <= 2001);
-  fs.rmSync(dir, { recursive: true, force: true });
+  fs.rmSync(dir, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 });
 });
 
 test('lines over 5 MB and malformed lines are skipped without error', async () => {
@@ -57,7 +57,7 @@ test('lines over 5 MB and malformed lines are skipped without error', async () =
   fs.writeFileSync(f, huge + '\n{broken\n' + ok + '\n');
   const t = await readTranscript(f);
   assert.deepStrictEqual(t.events.map((e) => e.text), ['hello there']);
-  fs.rmSync(dir, { recursive: true, force: true });
+  fs.rmSync(dir, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 });
 });
 
 test('cleanUserText strips known injections', () => {
@@ -81,5 +81,5 @@ test('listTranscripts ignores sub-agent directories and non-jsonl files', () => 
   assert.strictEqual(l.length, 1);
   assert.strictEqual(l[0].sessionId, 'abc');
   assert.strictEqual(l[0].slug, 'proj-slug');
-  fs.rmSync(dir, { recursive: true, force: true });
+  fs.rmSync(dir, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 });
 });

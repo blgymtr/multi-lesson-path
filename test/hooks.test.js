@@ -179,7 +179,7 @@ test('perf: 300 lessons, prompt hook in-process handler stays fast', () => {
     const hooks = require('../lib/hooks');
     const input = { prompt: 'please refactor the parser and add alpha7 plus beta7 handling ' + 'word '.repeat(150), cwd: home, session_id: 'perf' };
     hooks.handle('prompt', input); // warm up module loads
-    fs.rmSync(path.join(home, 'state'), { recursive: true, force: true });
+    fs.rmSync(path.join(home, 'state'), { recursive: true, force: true, maxRetries: 5, retryDelay: 100 });
     const t0 = process.hrtime.bigint();
     const out = hooks.handle('prompt', input);
     const ms = Number(process.hrtime.bigint() - t0) / 1e6;

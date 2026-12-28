@@ -14,7 +14,7 @@ function tmpDir(prefix) {
 }
 
 function rmDir(dir) {
-  try { fs.rmSync(dir, { recursive: true, force: true }); } catch (e) { /* best effort */ }
+  try { fs.rmSync(dir, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 }); } catch (e) { /* best effort */ }
 }
 
 // Fresh MLP_HOME with the fixture lessons copied in.

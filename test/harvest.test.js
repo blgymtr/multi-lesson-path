@@ -23,7 +23,7 @@ function setup() {
   fs.mkdirSync(dir, { recursive: true });
   const file = path.join(dir, 'sess-alice-1.jsonl');
   fs.copyFileSync(FIX, file);
-  return { base, home, root, file, cleanup: () => fs.rmSync(base, { recursive: true, force: true }) };
+  return { base, home, root, file, cleanup: () => fs.rmSync(base, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 }) };
 }
 const ctxFor = (home) => { const o = []; const e = []; return { home, json: false, out: (l) => o.push(l), err: (l) => e.push(l), o, e }; };
 
