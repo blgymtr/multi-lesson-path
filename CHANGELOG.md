@@ -8,7 +8,7 @@ All notable changes to this project are documented here. The format follows
 
 ### Added
 
-- CI workflow that runs the test suite on Linux, Windows and macOS with Node.js 18, 22 and 24.
+- CI workflow that runs the test suite on Linux and Windows with Node.js 18, 22 and 24, and on macOS with Node.js 24.
 
 ### Fixed
 
